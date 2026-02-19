@@ -1,0 +1,32 @@
+.divider:after,
+.divider:before {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #eee;
+}
+.h-custom {
+  height: calc(100% - 73px);
+}
+@media (max-width: 450px) {
+  .h-custom {
+    height: 100%;
+  }
+  
+.formcontrol{
+    width: 100%!important;
+}
+}
+table {
+  border-collapse: separate;
+  border-spacing: 0 1em;
+}
+
+/* .buttons {
+  margin-left: 10px;
+  margin-inline: 8px;
+} */
+
+.btn {
+  margin-inline: 8px;
+}

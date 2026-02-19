@@ -1,0 +1,22 @@
+h3{
+    text-align: center;
+}
+
+table{
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: separate;
+    border-spacing: 1rem 0.5em;
+    margin-top: 20px;
+}
+
+.greeting {
+    font-size: 20px;
+    margin-left: 46%;
+}
+
+.btnlvl {
+    padding: 20px;
+    margin-left: 48%;
+}

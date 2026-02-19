@@ -1,0 +1,21 @@
+<h4>Select your exam here!</h4> 
+<table>
+    <tbody>
+        <tr *ngFor = "let t of topics">
+            <td>{{t.tname}}</td>
+            <td><button class="btn" (click) = "selBtnClicked(t.tid)">Select</button></td>
+        
+        </tr>
+    </tbody>
+</table>
+
+<!-- <div class="container">
+    <div class="row1" *ngFor="let t of topics">
+        <span><button (click)="selBtnClicked(t.tid)">JAVA</button></span>
+        <span><button (click)="selBtnClicked(t.tid)">Python</button></span>
+        <span><button (click)="selBtnClicked(t.tid)">SQL</button></span>
+        <span><button (click)="selBtnClicked(t.tid)">C/C++</button></span>
+        <span><button (click)="selBtnClicked(t.tid)">PHP</button></span>
+        <span><button (click)="selBtnClicked(t.tid)">C#/.net</button></span>
+    </div>
+</div> -->

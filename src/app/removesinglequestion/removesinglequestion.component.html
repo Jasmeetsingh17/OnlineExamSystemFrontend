@@ -1,0 +1,14 @@
+<button class = "btn bttn" (click)="back()">Back to admin page</button>
+<br>
+<h3>All Questions</h3>
+<br>
+<table border="1">
+    <thead >
+        <th>Qid</th><th>Question</th><th>Remove Question</th>
+    </thead>
+    <tr *ngFor="let q of questions">
+        <td>{{q.qid}}</td>
+        <td>{{q.qname}}</td>
+        <td><button class="btn btn-success"(click)="deleteQuestion(q.qid)">Delete</button></td>
+    </tr>
+</table>
