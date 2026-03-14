@@ -11,7 +11,7 @@ import { Users } from './users';
 })
 export class ExamServiceService {
 
-  httpBaseUrl = "http://localhost:9098/rest/api";
+  httpBaseUrl = "http://localhost:8081/rest/api";
 
   constructor(private myhttp:HttpClient,private router: Router) { }
 
@@ -59,9 +59,11 @@ export class ExamServiceService {
   }
 
   upload(formData: FormData) {
-    let url='http://localhost:9098/rest/api/uploadcsv';
-    return this.myhttp.post(url, formData);
-  }
+  let url = 'http://localhost:8081/rest/api/uploadcsv';
+  return this.myhttp.post(url, formData, {
+    responseType: 'text'
+  });
+}
 
   getAllquestions(qs:Questions)
   {

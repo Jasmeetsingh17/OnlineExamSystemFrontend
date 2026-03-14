@@ -17,15 +17,21 @@ export class AddcsvquestionsComponent implements OnInit {
   onFileChange(event:any){
     this.file=event.target.files[0];
   }
-  upload() {
-    let formData: FormData = new FormData();
-    formData.append('file', this.file);
-    console.log(formData.get('file'));
-  
-    this.fileservice.upload(formData).subscribe(data => {
+ upload() {
+  let formData: FormData = new FormData();
+  formData.append('file', this.file);
+
+  this.fileservice.upload(formData).subscribe(
+    data => {
+      console.log(data);
       alert("Questions added successfully");
-    })
-  }
+    },
+    error => {
+      console.log(error);
+      alert("Upload failed");
+    }
+  );
+}
   back()
   {
     this.router.navigate(['adminpage']);
